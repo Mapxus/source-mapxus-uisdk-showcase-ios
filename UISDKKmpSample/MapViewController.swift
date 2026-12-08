@@ -30,12 +30,15 @@ final class MapViewController: UIViewController {
         sdk.start(route: Config.shared.appRoute)
     }
     
-    override func viewWillDisappear(_ animated: Bool) {
-        super.viewWillDisappear(animated)
-        if isMovingFromParent {
-            sdk.cleanup()
-        }
+    deinit {
+        sdk.cleanup()
     }
+//    override func viewWillDisappear(_ animated: Bool) {
+//        super.viewWillDisappear(animated)
+//        if isMovingFromParent {
+//            sdk.cleanup()
+//        }
+//    }
 
     private func setupListener() {
         guard let listener = Config.shared.listener else { return }

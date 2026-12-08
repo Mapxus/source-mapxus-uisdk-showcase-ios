@@ -10,7 +10,7 @@ PODS:
     - AFNetworking/PrivacyResources
   - AFNetworking/Serialization (4.0.5):
     - AFNetworking/PrivacyResources
-  - DropInUISDK (7.16.0):
+  - DropInUISDK (7.18.0):
     - MapxusBaseSDK (= 8.6.0)
   - IQKeyboardCore (1.0.9)
   - IQKeyboardManagerSwift (8.0.3):
@@ -67,7 +67,7 @@ PODS:
   - YYModel (1.0.6)
 
 DEPENDENCIES:
-  - DropInUISDK
+  - DropInUISDK (from `../integration-dropin-ui-sdk-ios`)
   - IQKeyboardManagerSwift
   - SnapKit
   - SVProgressHUD
@@ -86,14 +86,17 @@ SPEC REPOS:
     - SVProgressHUD
   https://github.com/Mapxus/mapxusSpecs.git:
     - AFNetworking
-    - DropInUISDK
     - MapxusBaseSDK
     - Secp256k1
     - YYModel
 
+EXTERNAL SOURCES:
+  DropInUISDK:
+    :path: "../integration-dropin-ui-sdk-ios"
+
 SPEC CHECKSUMS:
   AFNetworking: 835ebc2040310ad1794392552ae096271f31c8ff
-  DropInUISDK: ea5cdea70ac520c39d4d9e1a86e3a506a8eb52f0
+  DropInUISDK: c7a1de4d7c78a8374432be3ebbf2050c03d7ddb5
   IQKeyboardCore: 250a88dfc713b2ecbe1dce250811d054fc016959
   IQKeyboardManagerSwift: 7f6a9a1e2285732d3ff5f485ff921215253ea77e
   IQKeyboardNotification: 3b9bc812a5af2cf97df08a363d9daa9fc0dc1848
@@ -108,6 +111,6 @@ SPEC CHECKSUMS:
   SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
   YYModel: 30b7632ef7764dd1b40ae0875740e71c4393445f
 
-PODFILE CHECKSUM: 03e779a6792bba60da579b2a2a8281c9f6817326
+PODFILE CHECKSUM: 828e0863b4380cdb56c4654bc3d4f9f3ffd5769f
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0

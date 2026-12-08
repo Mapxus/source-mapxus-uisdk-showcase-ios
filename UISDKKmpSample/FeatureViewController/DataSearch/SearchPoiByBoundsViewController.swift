@@ -35,13 +35,6 @@ final class SearchPoiByBoundsViewController: BaseFeatureViewController {
         fatalError("init(coder:) has not been implemented")
     }
 
-    override func viewWillDisappear(_ animated: Bool) {
-        super.viewWillDisappear(animated)
-        if isMovingFromParent {
-            sdk.cleanup()
-        }
-    }
-
     override func viewDidLoad() {
         super.viewDidLoad()
         navigationItem.rightBarButtonItem = UIBarButtonItem(

@@ -9,7 +9,8 @@ target 'UISDKKmpSample' do
   use_frameworks!
 
   # Pods for UISDKKmpSample
-  pod 'DropInUISDK'#, :path => '../integration-dropin-ui-sdk-ios'
+  pod 'DropInUISDK', :path => '../integration-dropin-ui-sdk-ios'
+  #pod 'DropInUISDK-xd', :path => '../integration-mapxus-private-sdk-repo-ios/xd/integration-dropin-ui-sdk-ios-xd'
   #pod 'MapxusBaseSDK', :path => '../mapxus-base-sdk-ios'
   pod 'IQKeyboardManagerSwift'
   pod 'SVProgressHUD'
